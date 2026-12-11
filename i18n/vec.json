@@ -1,0 +1,11 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"dashiki-desc": "Vizuałizasion e canbiamento de ła configurasion del paneło de controło",
+	"dashiki-build": "Crea un paneło de controło co sta configurasion doparando el comando:",
+	"dashiki-annotate": "Varda e zonta anotasion:",
+	"dashiki-configuration-doc-link-text": "varda ła documentasion"
+}
